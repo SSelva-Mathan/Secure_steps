@@ -1,0 +1,154 @@
+{
+  "project_info": {
+    "project_number": "738347300585",
+    "project_id": "steps-13016",
+    "storage_bucket": "steps-13016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738347300585:android:fdc908eedb42dcb643a278",
+        "android_client_info": {
+          "package_name": "com.example.childSafety"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoVxGIhsTAvmfPHoWEI4U8kGx5sJJYndw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "738347300585-m2c4cb0516uucle9q47dbb04e4aerkrh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.childSafety"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738347300585:android:279ea68e8d68d8b643a278",
+        "android_client_info": {
+          "package_name": "com.example.child_safety"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoVxGIhsTAvmfPHoWEI4U8kGx5sJJYndw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "738347300585-m2c4cb0516uucle9q47dbb04e4aerkrh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.childSafety"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738347300585:android:b27f75b784ab4e1043a278",
+        "android_client_info": {
+          "package_name": "com.example.secure_steps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoVxGIhsTAvmfPHoWEI4U8kGx5sJJYndw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "738347300585-m2c4cb0516uucle9q47dbb04e4aerkrh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.childSafety"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738347300585:android:f09ec7a887fbd9b443a278",
+        "android_client_info": {
+          "package_name": "com.example.securesteps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoVxGIhsTAvmfPHoWEI4U8kGx5sJJYndw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "738347300585-0shm2urgqovd5h08mb28bd17o1k95cms.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "738347300585-m2c4cb0516uucle9q47dbb04e4aerkrh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.childSafety"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
